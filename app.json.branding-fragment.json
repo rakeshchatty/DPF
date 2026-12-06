@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "icon": "./assets/dpf-app-icon.png",
+    "splash": {
+      "image": "./assets/dpf-pro-clean-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#020A1B"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/dpf-app-icon.png",
+        "backgroundColor": "#020A1B"
+      }
+    }
+  }
+}

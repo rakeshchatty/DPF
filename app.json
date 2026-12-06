@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "DPF Care",
+    "slug": "dpf-care",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dpfproclean.dpfcare",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.dpfproclean.dpfcare",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/dpf-app-icon.png",
+        "backgroundColor": "#0B1B2B"
+      }
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-sharing"
+    ],
+    "icon": "./assets/dpf-app-icon.png",
+    "splash": {
+      "image": "./assets/dpf-pro-clean-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1B2B"
+    },
+    "scheme": "dpfcare",
+    "extra": {
+      "eas": {
+        "projectId": "39e2175f-f687-48e4-a31f-9cc9c0e1dc0b"
+      }
+    }
+  }
+}

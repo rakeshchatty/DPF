@@ -1,0 +1,8 @@
+[functions.issue-approval-link]
+verify_jwt = true
+
+[functions.customer-approval]
+verify_jwt = false
+
+[functions.submit-customer-approval]
+verify_jwt = false
