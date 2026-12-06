@@ -1,0 +1,1 @@
+DPF Pro Clean Services customer approval page branding update. Upload/replace the root index.html in the existing Cloudflare Worker static site. The logo is embedded in index.html, so no separate image asset is required. Existing approval API calls, token validation, signature capture and submit flow are retained.

@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "DPF Care",
@@ -5,6 +6,25 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "plugins": [
+      "expo-asset",
+      "expo-sharing",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/dpf-pro-clean-logo.png",
+          "imageWidth": 200,
+          "backgroundColor": "#0B1B2B"
+        }
+      ]
+    ],
+    "icon": "./assets/dpf-app-icon.png",
+    "scheme": "dpfcare",
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.dpfproclean.dpfcare",
@@ -18,17 +38,6 @@
         "backgroundColor": "#0B1B2B"
       }
     },
-    "plugins": [
-      "expo-asset",
-      "expo-sharing"
-    ],
-    "icon": "./assets/dpf-app-icon.png",
-    "splash": {
-      "image": "./assets/dpf-pro-clean-logo.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#0B1B2B"
-    },
-    "scheme": "dpfcare",
     "extra": {
       "eas": {
         "projectId": "39e2175f-f687-48e4-a31f-9cc9c0e1dc0b"
